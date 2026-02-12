@@ -1,0 +1,16 @@
+{
+  "name": "price-drop-notifier",
+  "version": "1.0.0",
+  "description": "Embeddable price-drop tracking widget",
+  "private": true,
+  "workspaces": [
+    "widget",
+    "server"
+  ],
+  "scripts": {
+    "build": "cd widget && npm run build",
+    "dev": "cd server && npm run dev"
+  },
+  "author": "Ahmed",
+  "license": "MIT"
+}

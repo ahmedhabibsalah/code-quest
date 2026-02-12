@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Price Drop Notifier - Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="demo-header">
+      <h1>$ Price Drop Notifier</h1>
+      <p>Lightweight embeddable widget for e-commerce price tracking</p>
+    </header>
+
+    <main class="demo-main">
+      <section class="product-card">
+        <div class="product-info">
+          <h2>Demo Product: Wireless Headphones</h2>
+          <p class="product-price">$129.99</p>
+          <p class="product-description">
+            Premium wireless headphones with active noise cancellation
+          </p>
+        </div>
+
+        <div class="widget-section">
+          <h3>Track This Price</h3>
+          <div id="widget-container"></div>
+        </div>
+      </section>
+
+      <section class="demo-info">
+        <h3>Test Cases</h3>
+        <div class="test-cases">
+          <div class="test-case">
+            <strong>Valid Email:</strong>
+            <code>user@example.com</code>
+            <span>→ Success (200)</span>
+          </div>
+          <div class="test-case">
+            <strong>Invalid Email:</strong>
+            <code>invalid-email</code>
+            <span>→ Validation error</span>
+          </div>
+          <div class="test-case">
+            <strong>Already Subscribed:</strong>
+            <code>test@example.com</code>
+            <span>→ Already subscribed (409)</span>
+          </div>
+          <div class="test-case">
+            <strong>Server Error:</strong>
+            <span>10% random chance → Server error (500)</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-features">
+        <h3>Features</h3>
+        <ul>
+          <li>4.3 KB gzipped bundle</li>
+          <li>Email validation</li>
+          <li>Loading states with animations</li>
+          <li>Error handling (400, 409, 500)</li>
+          <li>Timeout & retry logic</li>
+          <li>Responsive design</li>
+          <li>No dependencies</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="demo-footer">
+      <p>Built with vanilla TypeScript + CSS. No frameworks.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
